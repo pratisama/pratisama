@@ -5,6 +5,7 @@ I enjoy exploring the world of tech, learning how things work, how systems come 
 
 <h3> What I do: </h3>
 
+- I do agentic coding in Google Antigravity (_altho free tier😅_).
 - I work mostly with Python and many of its libraries and modules.
 - I also use C++ for trying out competitive programming. 
 - I know the basics of Java as well.
